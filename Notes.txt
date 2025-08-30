@@ -1,0 +1,5 @@
+npm init -y // Create package.json
+npm install --save-dev typescript // Specify typescript as dev dependency
+npx tsc --init // Init typescript project
+Edit tsconfig.json file for src, dist etc.
+npx tsc // Execute the compiler
